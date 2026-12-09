@@ -18,10 +18,6 @@ https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 
 Published by: Olist (olistbr) on Kaggle, with three additional collaborators displayed on the dataset page.
 
-Original data provider: Olist.
-
-License: CC BY-NC-SA 4.0 (Attribution-NonCommercial-ShareAlike 4.0 International).
-
 The dataset contains approximately 100,000 anonymized orders from Brazilian marketplaces between 2016 and 2018. It includes information about orders, customers, products, sellers, payments, shipping, geographical locations, and customer reviews.
 
 The original dataset is not redistributed in this repository. Download it directly from the original Kaggle source and review its current license and usage conditions before reuse.
